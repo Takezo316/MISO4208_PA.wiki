@@ -1,4 +1,6 @@
-### 1. Sprint 1
-### 1. Sprint 2
-### 1. Sprint 3
-### 1. Sprint 4
+* Sprint 1
+  * [Estrategia de Pruebas](https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas)
+  * [Arquitectura](https://github.com/Takezo316/MISO4208_PA/wiki/2.-Arquitectura)
+* Sprint 2
+* Sprint 3
+* Sprint 4
