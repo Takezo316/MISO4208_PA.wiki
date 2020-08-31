@@ -1,12 +1,19 @@
 
-
+<li> 
+<ol>
 1. [Home](https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas)
 2. [Arquitectura](https://github.com/Takezo316/MISO4208_PA/wiki/2.-Arquitectura)
+<ul>
+[Habitica](https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas)
+</ul>
+<ul>
+[Car Report](https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas)
+</ul>
 
-- [Habitica](https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas)
+<li>
+</ol>
 
-> -  [Car Report](https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas)
-
+<li>
 <li><a href="https://bit.ly/31EQBSG">Sprint 1</a>
         <ol>
                 <li><a href="">Bitácora</a></li>
