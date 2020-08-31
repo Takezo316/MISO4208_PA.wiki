@@ -1,18 +1,20 @@
 
-<li> 
 <ol>
-<a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Home</a>
-<ul>
-<a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Habitica</a>
-</ul>
-<ul>
-[Car Report](https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas)
-</ul>
+    <li>
+         <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Home</a>
+    <li>
+    <li>
+         <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Arquitectura</a>
+    <li>
+    <ul>
+         <li>
+             <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Habitica</a>
+         </li>
+         <li>
+             <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Car Report </a>
+         </li>
+    </ul>
 
-<li>
-</ol>
-
-<li>
 <li><a href="https://bit.ly/31EQBSG">Sprint 1</a>
         <ol>
                 <li><a href="">Bitácora</a></li>
@@ -25,6 +27,7 @@
                 </li>
         </ol>    
     </li>
+</0l>
 
 - Sprint 2
 - Sprint 3
