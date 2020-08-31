@@ -2,10 +2,10 @@
 <ol>
     <li>
          <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Home</a>
-    <li>
+    </li>
     <li>
          <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Arquitectura</a>
-    <li>
+    </li>
     <ul>
          <li>
              <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Habitica</a>
@@ -27,7 +27,7 @@
                 </li>
         </ol>    
     </li>
-</0l>
+</ol>
 
 - Sprint 2
 - Sprint 3
