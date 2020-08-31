@@ -6,14 +6,16 @@
     <li>
          <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Arquitectura</a>
     </li>
-    <ul>
+    <li>
+      <ul>
          <li>
              <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Habitica</a>
          </li>
          <li>
              <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Car Report </a>
          </li>
-    </ul>
+      </ul>
+    </li>
 
 <li><a href="https://bit.ly/31EQBSG">Sprint 1</a>
         <ol>
