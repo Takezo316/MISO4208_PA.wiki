@@ -16,7 +16,7 @@
     </li>
 
 
-<li><a href="https://bit.ly/31EQBSG">Sprint 1</a>
+<li><h1>Sprint 1</h1>
         <ol>
                 <li><a href="">Bitácora</a></li>
                 <li><a href="">Pruebas exploratorias</a></li>
