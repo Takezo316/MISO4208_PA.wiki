@@ -18,7 +18,7 @@
 
 <li><b>Sprint 1</b>
         <ol>
-                <li><a href="">Bitácora</a></li>
+                <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Bitacora">Bitácora</a></li>
                 <li><a href="">Pruebas exploratorias</a></li>
                 <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Estrategia de pruebas</a>
                     <ul>
