@@ -9,13 +9,12 @@
 
 <li><a href="https://bit.ly/31EQBSG">Sprint 1</a>
         <ol>
-                <li><a href="https://bit.ly/2MkxsC9">Bitácora</a></li>
-                <li><a href="https://bit.ly/2KGF9k1">Pruebas exploratorias</a></li>
-                <li><a href="https://bit.ly/2ZmgWrf">Estrategia de pruebas</a>
+                <li><a href="">Bitácora</a></li>
+                <li><a href="">Pruebas exploratorias</a></li>
+                <li><a href="">Estrategia de pruebas</a>
                     <ul>
-                        <li><a href="https://bit.ly/30GQzJP">PrestaShop</a></li>
-                        <li><a href="https://bit.ly/32dt8rU">GNUCash</a></li>
-                        <li><a href="https://bit.ly/2Lap4C4">Loop Habit Tracker</a></li>
+                        <li><a href="">Habitica</a></li>
+                        <li><a href="">Car Report</a></li>
                     </ul>
                 </li>
         </ol>    
