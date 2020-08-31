@@ -1,10 +1,9 @@
 
 <li> 
 <ol>
-1. [Home](https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas)
-2. [Arquitectura](https://github.com/Takezo316/MISO4208_PA/wiki/2.-Arquitectura)
+<a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Home</a>
 <ul>
-[Habitica](https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas)
+<a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Habitica</a>
 </ul>
 <ul>
 [Car Report](https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas)
