@@ -4,8 +4,6 @@ Se inician las pruebas exploratorias para encontrar el framework que nos va a ay
 
 Se inicia la definición de las primeras pruebas E2E para las apps que se usaran en el proyecto. 
 
-## 14/09/2020
-
 # Reunión equipo
 
 1. Se realiza reunión de revisión de tareas y alineación del equipo.
