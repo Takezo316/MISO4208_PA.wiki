@@ -2,15 +2,13 @@
 
 Car Report es una app para hacer seguimiento de el valor y tiempo en el que se realiza la tanqueada de gasolina de un véhiculo.
 
-## Contexto de ejecución
+## Contexto de Uso
 
-### Presupuesto de pruebas
+La aplicación es usada por solo un tipo de usuario.
 
-### Cobertura
+**Historias de usuario**
 
-### Enfoque
-
-### Contexto de uso
+Como usuario nuevo
 
 ## Objetivos
 
