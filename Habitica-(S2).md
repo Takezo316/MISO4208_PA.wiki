@@ -13,8 +13,9 @@ Como usuario, debo poder editar un hábito cambiándole el nombre y agregar nota
 
 ## Objetivos
 
+Validar el comportamiento de la aplicación al crear un hábito y editarlo.
 
 ## Tipos y niveles de pruebas
-Tipo de prueba:
+Tipo de prueba: E2E
 
-Nivel de prueba:
+Nivel de prueba: prueba de sistema
