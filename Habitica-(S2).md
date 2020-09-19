@@ -1,5 +1,6 @@
 ## Descripción
 
+Habitica es una palicación para la gamificación de tareas diarias o de cosas por hacer.
 
 ## Contexto de ejecución
 ### Presupuesto de pruebas
