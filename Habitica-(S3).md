@@ -70,25 +70,25 @@ A nivel de software se hace uso de las siguientes herramientas y librerías:
 En el actual Sprint se busca agregar a la herramienta de automatización de pruebas VRT y Generación de datos desde el punto de vista de pruebas, La conexión del modelo de base de datos junto con la cola del worker a nivel de infrastructura y disminuir el carry over o deuda técnica generada en el Sprint pasado. 
 
 ### Tipos y niveles de pruebas
-**Tipo de prueba:** VRT- Pruebas de GUI
-**Nivel de prueba:** Prueba de Sistema
-**Descripción:** Esta prueba busca detectar cambios de GUI mediante el uso de la librería resemblejs. La idea principal buscar tomar screenshoots del sistema cuando se encuentra en diferentes estados y buscar las diferencias generadas en la GUI. El criterio de aceptación dado a este tipo de prueba es definido a la vista del Tester.
-**Funcionalidades a probar:** Cambio de Avatar, Cambio de Nickname, Selección de habilidades fuertes y débiles, Diarias que vencen, pendientes completadas y recompensas en lista de deseos y personalizadas.
+**Tipo de prueba:** VRT- Pruebas de GUI  
+**Nivel de prueba:** Prueba de Sistema  
+**Descripción:** Esta prueba busca detectar cambios de GUI mediante el uso de la librería resemblejs. La idea principal buscar tomar screenshoots del sistema cuando se encuentra en diferentes estados y buscar las diferencias generadas en la GUI. El criterio de aceptación dado a este tipo de prueba es definido a la vista del Tester.  
+**Funcionalidades a probar:** Cambio de Avatar, Cambio de Nickname, Selección de habilidades fuertes y débiles, Diarias que vencen, pendientes completadas y recompensas en lista de deseos y personalizadas.  
 
-**Tipo de prueba:** Generación de datos
-**Nivel de prueba:** Prueba de Sistema
-**Descripción:** La prueba busca la creación de contenido con datos falsos de modo que se valide que se puede ingresar cualquier tipo de palabra en los títulos y notas de estas funcionalidades y aún así el contenido se cree.
-**Funcionalidades a probar:** Creación de los 4 tipos de contenidos en Habítica mediante el uso de datos falsos por título y nota.
+**Tipo de prueba:** Generación de datos  
+**Nivel de prueba:** Prueba de Sistema  
+**Descripción:** La prueba busca la creación de contenido con datos falsos de modo que se valide que se puede ingresar cualquier tipo de palabra en los títulos y notas de estas funcionalidades y aún así el contenido se cree.  
+**Funcionalidades a probar:** Creación de los 4 tipos de contenidos en Habítica mediante el uso de datos falsos por título y nota.  
 
-**Tipo de prueba:** Random Testing (Carry Over)
-**Nivel de prueba:** Prueba de Sistema
-**Descripción:** La prueba busca generar eventos aleatorios de modo que se pueda llevar la aplicación a un estado donde deje de funcionar, con el fin de encontrar posibles bugs que no cubren otras pruebas.
-**Funcionalidades a probar:** Generación de eventos aleatorios así como la cantidad de los mismos sobre la GUI.
+**Tipo de prueba:** Random Testing (Carry Over)  
+**Nivel de prueba:** Prueba de Sistema  
+**Descripción:** La prueba busca generar eventos aleatorios de modo que se pueda llevar la aplicación a un estado donde deje de funcionar, con el fin de encontrar posibles bugs que no cubren otras pruebas.  
+**Funcionalidades a probar:** Generación de eventos aleatorios así como la cantidad de los mismos sobre la GUI.  
 
-**Tipo de prueba:** BDD (Carry Over)
-**Nivel de prueba:** Prueba de Integración/Sistema
-**Descripción:** La prueba busca probar funcionalidades del sistema y evaluar el comportamiento del mismo a modo de historia de usuario, de modo que la prueba pueda ser incluso escrita y entendida por cualquier Stakeholder del proyecto, para esto se hace uso de Lenguaje Ubicuo (A nivel de dominio) y se apoya en lenguajes como Gherkin .
-**Funcionalidades a probar:** Registro, Login y Creación de tareas fueron las historias de usuario priorizadas por los testers para validar el sistema. 
+**Tipo de prueba:** BDD (Carry Over)  
+**Nivel de prueba:** Prueba de Integración/Sistema  
+**Descripción:** La prueba busca probar funcionalidades del sistema y evaluar el comportamiento del mismo a modo de historia de usuario, de modo que la prueba pueda ser incluso escrita y entendida por cualquier Stakeholder del proyecto, para esto se hace uso de Lenguaje Ubicuo (A nivel de dominio) y se apoya en lenguajes como Gherkin.  
+**Funcionalidades a probar:** Registro, Login y Creación de tareas fueron las historias de usuario priorizadas por los testers para validar el sistema.  
 
 ## Arquitectura
 
@@ -100,7 +100,7 @@ Se hace una refactorización de la arquitectura donde finalmente se define el mo
 
 ### VRT
 
-Ejecución de la prueba cambio de avatar
+Ejecución de la prueba cambio de avatar. Fijarse en el cabello
 
 Antes del cambio
 
