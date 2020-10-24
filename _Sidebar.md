@@ -34,15 +34,26 @@
         </ul>    
     </li>
     <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Sprint-2">Sprint 2</a>
-        <ol>
+        <ul>
             <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Bitacora-(S2)">Bitácora</a></li>
-            <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Bitacora-(S2)">Estrategia de pruebas
+            <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Estrategia-de-Pruebas-(S2)">Estrategia de pruebas
                 <ul>
                     <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Habitica-(S2)">Habitica</a></li>
                     <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Car-Report-(S2)">Car Report</a></li>
                 </ul>
             </li>
-        </ol>
+        </ul>
+    </li>
+    <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Sprint-3">Sprint 3</a>
+        <ul>
+            <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Bitacora-(S3)">Bitácora</a></li>
+            <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Estrategia-de-Pruebas-(S3)">Estrategia de pruebas
+                <ul>
+                    <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Habitica-(S3)">Habitica</a></li>
+                    <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Car-Report-(S3)">Car Report</a></li>
+                </ul>
+            </li>
+        </ul>
     </li>
 </ol>
 
