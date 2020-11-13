@@ -58,10 +58,9 @@
     <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Sprint-4">Sprint 4</a>
         <ul>
             <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Bitacora-(S4)">Bitácora</a></li>
-            <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Estrategia-de-Pruebas-(S3)">Estrategia de pruebas
+            <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Estrategia-de-pruebas">Estrategia de pruebas
                 <ul>
                     <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Habitica-(S3)">Habitica</a></li>
-                    <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Car-Report-(S3)">Car Report</a></li>
                 </ul>
             </li>
         </ul>
