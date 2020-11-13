@@ -55,7 +55,6 @@
             </li>
         </ul>
     </li>
-
     <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Sprint-4">Sprint 4</a>
         <ul>
             <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/Bitacora-(S3)">Bitácora</a></li>
