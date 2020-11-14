@@ -105,15 +105,15 @@ Se hace una refactorización de la arquitectura donde finalmente se define el mo
 ![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/generados.JPG)
 
 
-![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/mutantes.PNG)
+![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/mutantes.png)
 
 
 ## Mutantes Test
 
-![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/testejecutados.PNG)
+![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/testejecutados.png)
 
 
-![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/mutantes1.PNG)
+![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/mutantes1.png)
 
 
 
