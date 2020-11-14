@@ -87,7 +87,7 @@ Se hace una refactorización de la arquitectura donde finalmente se define el mo
 
 ## Mutation Modelo
 
-![db_mutation](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutation.png)
+![db_mutation](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/mutation.jpg)
 ## Ejecución de pruebas
 
 ### MUTACIÓN
