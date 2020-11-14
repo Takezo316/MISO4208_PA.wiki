@@ -67,13 +67,7 @@ A nivel de software se hace uso de las siguientes herramientas y librerías:
 
 ## Plan de ejecución
 
-En el actual Sprint se busca agregar a la herramienta de automatización de pruebas VRT y Generación de datos desde el punto de vista de pruebas, La conexión del modelo de base de datos junto con la cola del worker a nivel de infrastructura y disminuir el carry over o deuda técnica generada en el Sprint pasado. 
-
-### Tipos y niveles de pruebas
-**Tipo de prueba:** MUTATION
-**Nivel de prueba:** Prueba de Sistema  
-**Descripción:**  
-
+En el actual Sprint se busca agregar a la herramienta MutAPK para la generación de mutantes que nos permitan validar el set de pruebas  y se toma con plan complemntario disminuir el carry over o deuda técnica generada en el Sprint pasado. 
 
 
 ## Arquitectura
