@@ -100,12 +100,21 @@ Se hace una refactorización de la arquitectura donde finalmente se define el mo
 
 ### MUTACIÓN
 
+## Mutantes generados
 
-### Generación de datos
+![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/generados.JPG)
 
-Ejecución de la prueba de creación de hábitos con datos falsos
 
-![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/datagen.png)
+![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/mutantes.PNG)
+
+
+## Mutantes Test
+
+![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/testejecutados.PNG)
+
+
+![datagen](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutantes/mutantes1.PNG)
+
 
 
 ## Dificultades
