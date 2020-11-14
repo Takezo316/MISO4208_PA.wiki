@@ -78,9 +78,15 @@ En el actual Sprint se busca agregar a la herramienta de automatización de prue
 
 ## Arquitectura
 
+
+## Modelo de base de datos
 Se hace una refactorización de la arquitectura donde finalmente se define el modelo de base de datos
 
 ![db_pruebas](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/db_pruebas.png)
+
+
+## Mutation Modelo
+
 
 ## Ejecución de pruebas
 
