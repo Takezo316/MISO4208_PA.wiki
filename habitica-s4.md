@@ -98,21 +98,8 @@ Se hace una refactorización de la arquitectura donde finalmente se define el mo
 
 ## Ejecución de pruebas
 
-### VRT
+### MUTACIÓN
 
-Ejecución de la prueba cambio de avatar. Fijarse en el cabello
-
-Antes del cambio
-
-![s1](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/s1.png)
-
-Después del cambio
-
-![s2](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/s2.png)
-
-Diferencia
-
-![s3](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/s3.png)
 
 ### Generación de datos
 
@@ -123,12 +110,4 @@ Ejecución de la prueba de creación de hábitos con datos falsos
 
 ## Dificultades
 
-* El tiempo invertido a veces suele ser mas del necesario ya que el conocimiento sobre Nodejs de los integrantes es limitado así como el entendimiento de los diferentes frameworks de pruebas. Por ello, aunque se intenta dejar Cypress como estándar para la ejecución de pruebas a veces se ve limitado en acciones lo que nos fuerza a invertir mas tiempo en investigación.
-
-* Algunas pruebas realizadas sobre el sistema en Sprint pasados se rompieron ya que algunos criterios de selección de componentes cambios, esto puede deberse a que el sistema de Habítica parece tener habilitado i18n.
-
-* Las pruebas de VRT a veces suelen ser no concluyentes debido a que el screenshot generado por Cypress a veces se corre y es tomado en diferentes posiciones del scrollbar, esto hace que al comparar los screenshots con resemblejs resulte en que toda la imagen es diferente.
-
-* Ejecutar eventos y pruebas en cantidades puede desbloquear recompensas o logros, abrir popups etc. Esto afecta la conclusión de las pruebas.
-
-* No se logra la implementación de BDD
+* Los dos miembros del equipo se encontraron con dificultades medicas 
