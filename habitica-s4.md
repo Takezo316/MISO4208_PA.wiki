@@ -72,6 +72,8 @@ En el actual Sprint se busca agregar a la herramienta MutAPK para la generación
 
 ## Arquitectura
 
+![arquitectura](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/mutation-arq.jpg)
+
 
 ## Modelo de base de datos
 Se hace una refactorización de la arquitectura donde finalmente se define el modelo de base de datos
