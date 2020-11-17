@@ -6,7 +6,7 @@
         <a href="https://github.com/Takezo316/MISO4208_PA/wiki/2.-Arquitectura">Arquitectura</a>
         <ul>
             <li>
-                <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Habitica</a>
+                <a href="https://github.com/Takezo316/MISO4208_PA/wiki/Estrategia-pruebas">Habitica</a>
             </li>
             <li>
                 <a href="https://github.com/Takezo316/MISO4208_PA/wiki/1.-Estrategia-de-Pruebas">Car Report </a>
