@@ -33,6 +33,8 @@ Se trabajará en pruebas de internacionalización, enfocados en errores tales co
 
 Se invertirá el 40% del esfuerzo en las pruebas manuales
 
-Se enfocaran en monkey testing   
+Se enfocaran en monkey testing + Generación de datos para encontrar posibles errores
+
+Se tratará de hacer XSS y JMeter para Performance Testing
 
 
