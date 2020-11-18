@@ -26,7 +26,7 @@ Se trabajará en pruebas de internacionalización, enfocados en errores tales co
 * Alineación de texto
 * Alineación de botones 
 
-
+Evaluación de sesión en diferentes pestañas y navegadores
 
 
 ## Pruebas automáticas:
@@ -37,4 +37,5 @@ Se enfocaran en monkey testing + Generación de datos para encontrar posibles er
 
 Se tratará de hacer XSS y JMeter para Performance Testing
 
+Evaluación de enlaces rotos.
 
