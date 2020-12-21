@@ -70,7 +70,7 @@
             <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/bitacora-(S5)">Bitácora</a></li>
             <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/estrategiaFindBugs">Estrategia de pruebas
                 <ul>
-                    <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/habitica-s4">Habitica</a></li>
+                    <li><a href="https://github.com/Takezo316/MISO4208_PA/wiki/habitica-s5">Habitica</a></li>
                 </ul>
             </li>
         </ul>
