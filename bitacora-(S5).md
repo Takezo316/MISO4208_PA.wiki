@@ -17,3 +17,5 @@ Id 		| Título | Descripción | Método
 ----------------|---------------|---------------|--------------
 20 | sincronizar password app vs web | Al cambiar la contraseña desde la aplicación web de habitica, la sesión en app continua logeada con la contraseña anterior y le permite editar | Manual 
 21 | sincronizar password web vs web | Al cambiar la contraseña un navegador web de Habitica, la sesión en otro navegador web continua logeada con la contraseña anterior y le permite editar | Manual 
+22 | sin notificación | Al efectuar el cambio de contraseña, si ingresas mal la contraseña da una notificación, si no coinciden también te notifica, pero si el cambio es exitoso no se da notificación alguna | manual
+ 
