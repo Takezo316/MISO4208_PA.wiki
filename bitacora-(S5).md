@@ -18,4 +18,4 @@ Id 		| Título | Descripción | Método
 20 | sincronizar password app vs web | Al cambiar la contraseña desde la aplicación web de habitica, la sesión en app continua logeada con la contraseña anterior y le permite editar | Manual 
 21 | sincronizar password web vs web | Al cambiar la contraseña un navegador web de Habitica, la sesión en otro navegador web continua logeada con la contraseña anterior y le permite editar | Manual 
 22 | sin notificación | Al efectuar el cambio de contraseña, si ingresas mal la contraseña da una notificación, si no coinciden también te notifica, pero si el cambio es exitoso no se da notificación alguna | manual
- 
+22 | Notificaciones persistentes | al generarse la notificación por error en contraseña (por longitud, o diferencia entre contraseñas o contraseña erronea) este mensaje de error es persistente durante la navegación por Habitica y solo desaparece si das click sobre el directamente | manual 
