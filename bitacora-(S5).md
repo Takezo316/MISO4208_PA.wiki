@@ -10,9 +10,10 @@ Id 		| Título | Descripción | Método
 4 		| Avatar sin interacción | Se presenta el Avatar como elemento clickeable en el popup de perfil pero este no dispara acción alguna, se espera que dispare la acción de editar | Manual
 5 		| Filtro RegEx | La expresión regular del filtro solo funciona mediante matches o palabras exactas, tiene en cuenta ignorar mayúsculas pero no acentos  | Manual
 6 		| iOS | La versión 3.1.2 de iOS tiene un bug severo que no deja abrir la aplicación | Reporte
-7 		| Opción logros | La opción Logros en el popup de perfil no aparece alineada con las demas opciones | Manual
+7 		| Opción logros | La opción Logros en el popup de perfil no aparece alineada con las demás opciones | Manual
 
 
 Id 		| Título | Descripción | Método
 ----------------|---------------|---------------|--------------
-20 | sincronizar password | Al cambiar la contraseña desde la aplicación web de habitica, la sesión en app continua logeada con la contraseña anterior y le permite editar | Manual 
+20 | sincronizar password app vs web | Al cambiar la contraseña desde la aplicación web de habitica, la sesión en app continua logeada con la contraseña anterior y le permite editar | Manual 
+21 | sincronizar password web vs web | Al cambiar la contraseña un navegador web de Habitica, la sesión en otro navegador web continua logeada con la contraseña anterior y le permite editar | Manual 
