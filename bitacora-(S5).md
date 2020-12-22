@@ -11,3 +11,8 @@ Id 		| Título | Descripción | Método
 5 		| Filtro RegEx | La expresión regular del filtro solo funciona mediante matches o palabras exactas, tiene en cuenta ignorar mayúsculas pero no acentos  | Manual
 6 		| iOS | La versión 3.1.2 de iOS tiene un bug severo que no deja abrir la aplicación | Reporte
 7 		| Opción logros | La opción Logros en el popup de perfil no aparece alineada con las demas opciones | Manual
+
+
+Id 		| Título | Descripción | Método
+----------------|---------------|---------------|--------------
+20 | sincronizar password | Al cambiar la contraseña desde la aplicación web de habitica, la sesión en app continua logeada con la contraseña anterior y le permite editar | Manual 
