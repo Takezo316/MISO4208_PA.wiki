@@ -21,12 +21,13 @@ Id 		| Título | Descripción | Método
 20 | sincronizar password app vs web | Al cambiar la contraseña desde la aplicación web de habitica, la sesión en app continua logeada con la contraseña anterior y le permite editar | Manual 
 21 | sincronizar password web vs web | Al cambiar la contraseña un navegador web de Habitica, la sesión en otro navegador web continua logeada con la contraseña anterior y le permite editar | Manual 
 22 | sin notificación | Al efectuar el cambio de contraseña, si ingresas mal la contraseña da una notificación, si no coinciden también te notifica, pero si el cambio es exitoso no se da notificación alguna | manual
-22 | Notificaciones persistentes | al generarse la notificación por error en contraseña (por longitud, o diferencia entre contraseñas o contraseña erronea) este mensaje de error es persistente durante la navegación por Habitica y solo desaparece si das click sobre el directamente | manual 
-23 | Navegación Guilds | Al utilizar la barra de navegación superior para ir al gremio, la navegación esperada de manera intuitiva sería navegar a gremios, sin embargo se carga la vista de la taberna (Tavern chat)  junto con los tabs de My Guild y Discovery Guild | manual
+23 | Notificaciones persistentes | al generarse la notificación por error en contraseña (por longitud, o diferencia entre contraseñas o contraseña erronea) este mensaje de error es persistente durante la navegación por Habitica y solo desaparece si das click sobre el directamente | manual 
 24 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Recompensa | manual
 25 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Pendiente | manual
 26 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Diaria | manual
 27 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Hábito | manual
+28 | Navegación Guilds | Al utilizar la barra de navegación superior para ir al gremio, la navegación esperada de manera intuitiva sería navegar a gremios, sin embargo se carga la vista de la taberna (Tavern chat)  junto con los tabs de My Guild y Discovery Guild | manual
+
 
 Internacionalización 
 Id 		| Idioma |   Título | Descripción   | Método
