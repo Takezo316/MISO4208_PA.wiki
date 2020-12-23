@@ -23,22 +23,15 @@ Id 		| Idioma |   Título | Descripción   | Método       | Evidencia
 16 | Español | notificación new Magic | titulo de la notificación en español y contenido en inglés | manual | [Ver img](https://github.com/Takezo316/MISO4208_PA/wiki/Internacionalizaci%C3%B3n-Bugs#evidencia-16)
 17 | Español | avatar backgrounds | el botón para bloquear los backgrounds del avatar se encuentra con su label en ingles a pesar de estar configurado en español | manual | [Ver img](https://github.com/Takezo316/MISO4208_PA/wiki/Internacionalizaci%C3%B3n-Bugs#evidencia-17)
 18 | Español | conjunto 79 | Al ver los fondos de avatar el ultimo set de conjuntos "SET 79: Released December 2020" aparece en inglés mientras que los anteriores se despliegan en español | manual | [Ver img](https://github.com/Takezo316/MISO4208_PA/wiki/Internacionalizaci%C3%B3n-Bugs#evidencia-18)
+19 | Español | incognito | Se inicia sesión en Habitica en google chrome y sale el idioma en Japonés, se inicia en chrome en modo incognito y es cargada en Español | manual | [Ver img](https://github.com/Takezo316/MISO4208_PA/wiki/Internacionalizaci%C3%B3n-Bugs#evidencia-19)
+
 
 
 
 
 Id 		| Título | Descripción | Método
 ----------------|---------------|---------------|--------------
-1 		| Barra de regalos | La barra de regalos sigue apareciendo una vez es cerrada, y cada vez que hay un login | Automático
-2 		| i18n en local | La instalación local no contempla el archivo de configuración de i18n, por lo que al hacer la instalación local, la aplicación aunque funcional sale sin texto | Manual
-3 		| Salida de Hábito | El popup Hábito no presenta la equis de salida  | Manual
-4 		| Avatar sin interacción | Se presenta el Avatar como elemento clickeable en el popup de perfil pero este no dispara acción alguna, se espera que dispare la acción de editar | Manual
-5 		| Filtro RegEx | La expresión regular del filtro solo funciona mediante matches o palabras exactas, tiene en cuenta ignorar mayúsculas pero no acentos  | Manual
-6 		| iOS | La versión 3.1.2 de iOS tiene un bug severo que no deja abrir la aplicación | Reporte
-7 		| Opción logros | La opción Logros en el popup de perfil no aparece alineada con las demás opciones | Manual
-8 		| Salida de Diaria | El popup Diaria no presenta la equis de salida  | Manual
-9 		| Salida de Pendiente | El popup Pendiente no presenta la equis de salida  | Manual
-10 		| Salida de Recompensa | El popup Recompensa presenta la equis de salida  | Manual
+
 
 
 Id 		| Título | Descripción | Método
@@ -52,6 +45,16 @@ Id 		| Título | Descripción | Método
 26 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Diaria | manual
 27 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Hábito | manual
 28 | Navegación Guilds | Al utilizar la barra de navegación superior para ir al gremio, la navegación esperada de manera intuitiva sería navegar a gremios, sin embargo se carga la vista de la taberna (Tavern chat)  junto con los tabs de My Guild y Discovery Guild | manual
+29 		| Barra de regalos | La barra de regalos sigue apareciendo una vez es cerrada, y cada vez que hay un login | Automático
+30 		| i18n en local | La instalación local no contempla el archivo de configuración de i18n, por lo que al hacer la instalación local, la aplicación aunque funcional sale sin texto | Manual
+31 		| Salida de Hábito | El popup Hábito no presenta la equis de salida  | Manual
+32 		| Avatar sin interacción | Se presenta el Avatar como elemento clickeable en el popup de perfil pero este no dispara acción alguna, se espera que dispare la acción de editar | Manual
+32 		| Filtro RegEx | La expresión regular del filtro solo funciona mediante matches o palabras exactas, tiene en cuenta ignorar mayúsculas pero no acentos  | Manual
+34 		| iOS | La versión 3.1.2 de iOS tiene un bug severo que no deja abrir la aplicación | Reporte
+35 		| Opción logros | La opción Logros en el popup de perfil no aparece alineada con las demás opciones | Manual
+36 		| Salida de Diaria | El popup Diaria no presenta la equis de salida  | Manual
+37 		| Salida de Pendiente | El popup Pendiente no presenta la equis de salida  | Manual
+38 		| Salida de Recompensa | El popup Recompensa presenta la equis de salida  | Manual
 
 
 
