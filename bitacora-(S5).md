@@ -45,8 +45,8 @@ Id 		| Idioma |   Título | Descripción   | Método
 11 | Español | Descripción Recompensas  | la descripción y titulo se mantienen en inglés cuando la configuración está en español (solo sucede con los artículos nuevos) | manual
 12 | Japonés | grupo tarjetas  | las tarjetas de grupo en japonés despliegan contenido en los dos idiomas  | manual
 13 | Español | grupo titulo cards  | el titulo y contenido de la tarjeta central muestra contiendo en inglés mientras que la izquierda carga correctamente el titulo en español | manual
-5 | Japonés | ToDo  | Al ver la | manual
-5 | Japonés | ToDo  | Al ver la | manual
+14 |  Español |Anuncio Actualización | se presentan los anuncios de actualización con titulo "cosas nuevas, por Bailey" y el contenido en inglés  |  manual
+15 |  Español | botón este alerta | el botón para descartar la alerta presenta una mala traducción con el texto "Descartar este alerta" | manual
 5 | Japonés | ToDo  | Al ver la | manual
 5 | Japonés | ToDo  | Al ver la | manual
 5 | Japonés | ToDo  | Al ver la | manual
