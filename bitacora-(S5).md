@@ -53,4 +53,5 @@ Id 		| Título | Descripción | Método
 38 		| Salida de Recompensa | El popup Recompensa presenta la equis de salida  | Manual
 39 		| msj sin dinero | El popup con el mensaje de "No tienes dinero suficiente" no es desplegado con los accesorios nuevos (el boton de compra si aparece deshabilitado  | Manual
 40 		| Foto perfil | al ingresar a usuario>perfil>foto solicita ingresar una url sin embargo el mismo no valida el formato del texto ingresado generando incoherencias | Manual
+41 		| titulo habito largo | al ingresar un titulo de habito muy largo el mismo se despliega completo consumiendo toda la pantalla, generando un problema de usabilidad | Manual
 
