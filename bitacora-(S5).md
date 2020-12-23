@@ -19,3 +19,20 @@ Id 		| Título | Descripción | Método
 21 | sincronizar password web vs web | Al cambiar la contraseña un navegador web de Habitica, la sesión en otro navegador web continua logeada con la contraseña anterior y le permite editar | Manual 
 22 | sin notificación | Al efectuar el cambio de contraseña, si ingresas mal la contraseña da una notificación, si no coinciden también te notifica, pero si el cambio es exitoso no se da notificación alguna | manual
 22 | Notificaciones persistentes | al generarse la notificación por error en contraseña (por longitud, o diferencia entre contraseñas o contraseña erronea) este mensaje de error es persistente durante la navegación por Habitica y solo desaparece si das click sobre el directamente | manual 
+23 | Navegación Guilds | Al utilizar la barra de navegación superior para ir al gremio, la navegación esperada de manera intuitiva sería navegar a gremios, sin embargo se carga la vista de la taberna (Tavern chat)  junto con los tabs de My Guild y Discovery Guild | manual
+
+
+Internacionalización 
+Id 		| Idioma |   Título | Descripción   | Método
+----------------|--------|----------|---------------|--------------
+1 | Japonés | footer traducción | al colocar la aplicación en idioma Japonés la palabra "Android" debería ser traducida como "アンドロイド" y no se realiza esta traducción | Manual
+2 | Japonés | footer derechos Japonés | al colocar la aplicación en idioma Japonés los derechos de autor salen en idioma ingles como "© 2020 Habitica. All rights reserved." | manual
+3 | Español | footer derechos Español | al colocar la aplicación en idioma Español los derechos de autor salen en idioma ingles como "© 2020 Habitica. All rights reserved." | manual
+4 | Japonés | campaña regalo  | Al desplegar la publicidad de navidad, que al regalar una suscripción se optiene una igual, el texto se depliega en inglés "Gift One, Get One event going on now!" | manual
+5 | Japonés | ToDo  | Al ver las tareas, el label de la pestaña de tareas pendientes (ToDo) se muestra en inglés | manual
+6 | Español | labels tareas  | Al ver las pestañas de las tareas aparecen cortadas con puntos suspensivos, esto sucede con la vista al 100%, al bajar el tamaño se completa en responsive | manual
+7 | Español | Titulo Grupo  | Al ir a la pestaña Grupo se visualiza el titulo principal en inglés "Need more for your Group?"  | manual
+5 | Japonés | ToDo  | Al ver la | manual
+5 | Japonés | ToDo  | Al ver la | manual
+5 | Japonés | ToDo  | Al ver la | manual
+5 | Japonés | ToDo  | Al ver la | manual
