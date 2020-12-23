@@ -47,6 +47,6 @@ Id 		| Idioma |   Título | Descripción   | Método
 13 | Español | grupo titulo cards  | el titulo y contenido de la tarjeta central muestra contiendo en inglés mientras que la izquierda carga correctamente el titulo en español | manual
 14 |  Español |Anuncio Actualización | se presentan los anuncios de actualización con titulo "cosas nuevas, por Bailey" y el contenido en inglés  |  manual
 15 |  Español | botón este alerta | el botón para descartar la alerta presenta una mala traducción con el texto "Descartar este alerta" | manual
-5 | Japonés | ToDo  | Al ver la | manual
+16 | Español | notificación new Magic | titulo de la notificación en español y contenido en inglés | manual
 5 | Japonés | ToDo  | Al ver la | manual
 5 | Japonés | ToDo  | Al ver la | manual
