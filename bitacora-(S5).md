@@ -42,7 +42,7 @@ Id 		| Idioma |   Título | Descripción   | Método
 8 | Japonés | plan de grupo | En la pestaña plan de grupo (グループプラン) se visualiza el valor del costo en inglés "Just$9per month +$3per member*" | manual
 9 | Español | tarjeta Tareas Equipo  | Al ver la card de tareas basadas en equipo el titulo aparece en español y la descripción en inglés | manual
 10 | Japonés | Descripción Caña pescar  | fecha de disponibilidad en Japonés mientras que el titulo y descripción quedan en inglés | manual 
-11 | Español | Descripción Recompensas  | la descripción y titulo se mantienen en inglés cuando la configuración está en español | manual
+11 | Español | Descripción Recompensas  | la descripción y titulo se mantienen en inglés cuando la configuración está en español (solo sucede con los artículos nuevos) | manual
 5 | Japonés | ToDo  | Al ver la | manual
 5 | Japonés | ToDo  | Al ver la | manual
 5 | Japonés | ToDo  | Al ver la | manual
