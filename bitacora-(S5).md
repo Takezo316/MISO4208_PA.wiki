@@ -29,10 +29,6 @@ Id 		| Idioma |   Título | Descripción   | Método       | Evidencia
 
 
 
-Id 		| Título | Descripción | Método
-----------------|---------------|---------------|--------------
-
-
 
 Id 		| Título | Descripción | Método
 ----------------|---------------|---------------|--------------
@@ -55,6 +51,6 @@ Id 		| Título | Descripción | Método
 36 		| Salida de Diaria | El popup Diaria no presenta la equis de salida  | Manual
 37 		| Salida de Pendiente | El popup Pendiente no presenta la equis de salida  | Manual
 38 		| Salida de Recompensa | El popup Recompensa presenta la equis de salida  | Manual
-
+39 		| msj sin dinero | El popup con el mensaje de "No tienes dinero suficiente" no es desplegado con los accesorios nuevos (el boton de compra si aparece deshabilitado  | Manual
 
 
