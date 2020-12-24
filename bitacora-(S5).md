@@ -32,7 +32,7 @@ Id 		| Idioma |   Título | Descripción   | Método       | Evidencia
 ### Web Mobile  
 Id 		| dispositivo |   Título | Descripción   | Método       | Evidencia
 ----------------|-------------|----------|---------------|--------------|---------------
-23 | Redmi 7  | 
+23 | Redmi 7  |  |   |   |    | ![Ver Img](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/defectos/Mobile23.JPG)
 
 
 Id 		| Título | Descripción | Método
