@@ -41,28 +41,12 @@ Id 		| dispositivo |   Título | Descripción   | Método       | Evidencia
 29 | Redmi 7 | mensaje gift sobrepuesto | El mensaje de regalo de navidad se ve sobrepuesto con las pestañas de suscripción  | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-29)
 30 | Redmi 7  | Exportar datos label | el mensaje de Exportar datos se ve sobrepuesto al "código promocional"  | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-30)
 31 | Redmi 7 | Equipos popup | el popup de equipos se corta por la derecha del dispositivo | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-31)
-26 | Galaxy S5 |  |   | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-32)
-26 | Galaxy S5 |  |   | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-33)
-26 | Galaxy S5 |  |   | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-26)
-26 | Galaxy S5 |  |   | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-26)
 
 
 Id 		| Título | Descripción | Método
 ----------------|---------------|---------------|--------------
-20 | sincronizar password app vs web | Al cambiar la contraseña desde la aplicación web de habitica, la sesión en app continua logeada con la contraseña anterior y le permite editar | Manual 
-21 | sincronizar password web vs web | Al cambiar la contraseña un navegador web de Habitica, la sesión en otro navegador web continua logeada con la contraseña anterior y le permite editar | Manual 
-22 | sin notificación | Al efectuar el cambio de contraseña, si ingresas mal la contraseña da una notificación, si no coinciden también te notifica, pero si el cambio es exitoso no se da notificación alguna | manual
-23 | Notificaciones persistentes | al generarse la notificación por error en contraseña (por longitud, o diferencia entre contraseñas o contraseña erronea) este mensaje de error es persistente durante la navegación por Habitica y solo desaparece si das click sobre el directamente | manual 
-24 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Recompensa | manual
-25 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Pendiente | manual
-26 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Diaria | manual
-27 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Hábito | manual
-28 | Navegación Guilds | Al utilizar la barra de navegación superior para ir al gremio, la navegación esperada de manera intuitiva sería navegar a gremios, sin embargo se carga la vista de la taberna (Tavern chat)  junto con los tabs de My Guild y Discovery Guild | manual
-29 		| Barra de regalos | La barra de regalos sigue apareciendo una vez es cerrada, y cada vez que hay un login | Automático
-30 		| i18n en local | La instalación local no contempla el archivo de configuración de i18n, por lo que al hacer la instalación local, la aplicación aunque funcional sale sin texto | Manual
-31 		| Salida de Hábito | El popup Hábito no presenta la equis de salida  | Manual
 32 		| Avatar sin interacción | Se presenta el Avatar como elemento clickeable en el popup de perfil pero este no dispara acción alguna, se espera que dispare la acción de editar | Manual
-32 		| Filtro RegEx | La expresión regular del filtro solo funciona mediante matches o palabras exactas, tiene en cuenta ignorar mayúsculas pero no acentos  | Manual
+33 		| Filtro RegEx | La expresión regular del filtro solo funciona mediante matches o palabras exactas, tiene en cuenta ignorar mayúsculas pero no acentos  | Manual
 34 		| iOS | La versión 3.1.2 de iOS tiene un bug severo que no deja abrir la aplicación | Reporte
 35 		| Opción logros | La opción Logros en el popup de perfil no aparece alineada con las demás opciones | Manual
 36 		| Salida de Diaria | El popup Diaria no presenta la equis de salida  | Manual
@@ -71,4 +55,16 @@ Id 		| Título | Descripción | Método
 39 		| msj sin dinero | El popup con el mensaje de "No tienes dinero suficiente" no es desplegado con los accesorios nuevos (el boton de compra si aparece deshabilitado  | Manual
 40 		| Foto perfil | al ingresar a usuario>perfil>foto solicita ingresar una url sin embargo el mismo no valida el formato del texto ingresado generando incoherencias | Manual
 41 		| titulo habito largo | al ingresar un titulo de habito muy largo el mismo se despliega completo consumiendo toda la pantalla, generando un problema de usabilidad | Manual
+42 | sincronizar password app vs web | Al cambiar la contraseña desde la aplicación web de habitica, la sesión en app continua logeada con la contraseña anterior y le permite editar | Manual 
+43 | sincronizar password web vs web | Al cambiar la contraseña un navegador web de Habitica, la sesión en otro navegador web continua logeada con la contraseña anterior y le permite editar | Manual 
+44 | sin notificación | Al efectuar el cambio de contraseña, si ingresas mal la contraseña da una notificación, si no coinciden también te notifica, pero si el cambio es exitoso no se da notificación alguna | manual
+45 | Notificaciones persistentes | al generarse la notificación por error en contraseña (por longitud, o diferencia entre contraseñas o contraseña erronea) este mensaje de error es persistente durante la navegación por Habitica y solo desaparece si das click sobre el directamente | manual 
+46 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Recompensa | manual
+47 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Pendiente | manual
+48 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Diaria | manual
+49 | salida Popups  | Al ingresar a "Crea Un Equipo" se permite salir del popup al dar click por fuera del mismo o al oprimir escape cosa que no sucede con el popup de Hábito | manual
+50 | Navegación Guilds | Al utilizar la barra de navegación superior para ir al gremio, la navegación esperada de manera intuitiva sería navegar a gremios, sin embargo se carga la vista de la taberna (Tavern chat)  junto con los tabs de My Guild y Discovery Guild | manual
+51 		| Barra de regalos | La barra de regalos sigue apareciendo una vez es cerrada, y cada vez que hay un login | Automático
+52 		| i18n en local | La instalación local no contempla el archivo de configuración de i18n, por lo que al hacer la instalación local, la aplicación aunque funcional sale sin texto | Manual
+53 		| Salida de Hábito | El popup Hábito no presenta la equis de salida  | Manual
 
