@@ -39,7 +39,7 @@ Id 		| dispositivo |   Título | Descripción   | Método       | Evidencia
 27 | iPhone 5/SE | pociones de eclosión | labels sobrepuestos en tiendas>Mercado  | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-27)
 28 | Redmi 7 | popup cortado | al desplegar popup en Redmi 7 se corta la notificación impidiendo entenderla | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-26)
 29 | Redmi 7 | mensaje gift sobrepuesto | El mensaje de regalo de navidad se ve sobrepuesto con las pestañas de suscripción  | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-29)
-26 | Galaxy S5 |  |   | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-26)
+30 | Redmi 7  | Exportar datos label | el mensaje de Exportar datos se ve sobrepuesto al "código promocional"  | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-30)
 26 | Galaxy S5 |  |   | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-26)
 
 
