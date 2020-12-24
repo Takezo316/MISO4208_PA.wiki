@@ -36,7 +36,7 @@ Id 		| dispositivo |   Título | Descripción   | Método       | Evidencia
 24 | iPhone 5/SE | Nivel guerrero truncado | Se corta el mensaje que indica el nivel del guerrero impidiendo mostar el número en iphone, en otros dispositivos como Motorola muestra el número pero no el label completo "Nivel 6 Guerrero"  | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-24)
 25 | Galaxy S5 | salud y experiencia sobrepuestas | La barra de salud, experiencia e incluso el nombre de usuario aparecen invadiendo el espacio del avatar  | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-25)
 26 | Pixel 2 XL | cards grupo traslapadas | al revisar las cards de "https://habitica.com/group-plans" se muestran una sobre otra en la versión mobile para un cel Pixel 2 XL | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-26)
-26 | Galaxy S5 |  |   | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-26)
+27 | iPhone 5/SE | pociones de eclosión | labels sobrepuestos en tiendas>Mercado  | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-27)
 26 | Galaxy S5 |  |   | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-26)
 26 | Galaxy S5 |  |   | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-26)
 26 | Galaxy S5 |  |   | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-26)
