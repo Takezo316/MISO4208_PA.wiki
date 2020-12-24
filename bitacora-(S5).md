@@ -32,7 +32,7 @@ Id 		| Idioma |   Título | Descripción   | Método       | Evidencia
 ### Web Mobile  
 Id 		| dispositivo |   Título | Descripción   | Método       | Evidencia
 ----------------|-------------|----------|---------------|--------------|---------------
-23 | Redmi 7  |  |   |   |  [https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-23](Ver Img)
+23 | Redmi 7  |  |   |   |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-23)
 
 
 Id 		| Título | Descripción | Método
