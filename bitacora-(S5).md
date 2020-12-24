@@ -25,7 +25,7 @@ Id 		| Idioma |   Título | Descripción   | Método       | Evidencia
 18 | Español | conjunto 79 | Al ver los fondos de avatar el ultimo set de conjuntos "SET 79: Released December 2020" aparece en inglés mientras que los anteriores se despliegan en español | manual | [Ver img](https://github.com/Takezo316/MISO4208_PA/wiki/Internacionalizaci%C3%B3n-Bugs#evidencia-18)
 19 | Español | incognito | Se inicia sesión en Habitica en google chrome y sale el idioma en Japonés, se inicia en chrome en modo incognito y es cargada en Español | manual | [Ver img](https://github.com/Takezo316/MISO4208_PA/wiki/Internacionalizaci%C3%B3n-Bugs#evidencia-19)
 20 | escritura izq-der | alineación | los idiomas que deben tener alineación derecha siguen teniendo la alienación izquierda | manual | [Ver img](https://github.com/Takezo316/MISO4208_PA/wiki/Internacionalizaci%C3%B3n-Bugs#evidencia-20)
-
+21 | Japonés | Números Japonés| Los números del año en Usuario>Editar Avatar>Fondos aparecen en el formato 1,2,3,4,5,6,7,8,9  | manual | [Ver img](https://github.com/Takezo316/MISO4208_PA/wiki/Internacionalizaci%C3%B3n-Bugs#evidencia-21)
 
 
 
