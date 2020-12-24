@@ -72,3 +72,18 @@
 ![evidencia1](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/defectos/internacionalizacion18.JPG)
 
 
+### Evidencia 19
+![evidencia1](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/defectos/internacionalizacion19.JPG)
+
+
+### Evidencia 20
+![evidencia1](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/defectos/internacionalizacion20.JPG)
+
+
+### Evidencia 21
+![evidencia1](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/defectos/internacionalizacion21.JPG)
+
+
+### Evidencia 22
+![evidencia1](https://raw.githubusercontent.com/Takezo316/MISO4208_PA/master/wikifiles/defectos/internacionalizacion22.JPG)
+
