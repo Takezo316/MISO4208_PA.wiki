@@ -33,6 +33,9 @@ Id 		| Idioma |   Título | Descripción   | Método       | Evidencia
 Id 		| dispositivo |   Título | Descripción   | Método       | Evidencia
 ----------------|-------------|----------|---------------|--------------|---------------
 23 | iPhone 5/SE | gift label desbordado | Al cargar el mensaje de regalo de navidad en un iPhone 5/SE se sale de su espacio y se pierde le mensaje  | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-23)
+24 | iPhone 5/SE | Nivel guerrero truncado | Se corta el mensaje que indica el nivel del guerrero impidiendo mostar el número en iphone, en otros dispositivos como Motorola muestra el número pero no el label completo "Nivel 6 Guerrero"  | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-24)
+25 | Galaxy S5 | salud y experiencia sobrepuestas | La barra de salud, experiencia e incluso el nombre de usuario aparecen invadiendo el espacio del avatar  | Manual  |  [Ver Img](https://github.com/Takezo316/MISO4208_PA/wiki/Mobile#evidencia-bugs-mobile-25)
+
 
 
 Id 		| Título | Descripción | Método
